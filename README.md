@@ -41,7 +41,6 @@ Toyota-Stock-Analysis/
 │   └── Toyota_Stock_Analysis_Report.pdf
 │
 ├── README.md
-└── LICENSE
 ```
 
 ---
