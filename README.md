@@ -107,11 +107,12 @@ The following features were created to support dashboard analysis:
 
 ---
 
-## 👥 Team Members
+## 👤 My Contributions
 
-- Arnav Chatterjee
-- Meera Kumar
-- Anandika Dilip
+- Cleaned and preprocessed stock market data using Pandas.
+- Performed feature engineering to create analytical columns.
+- Designed and developed interactive Power BI dashboards.
+- Analyzed market trends and summarized key financial insights.
 
 ---
 
